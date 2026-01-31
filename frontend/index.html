@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hotel Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <h1>🍽️ Hotel Menu</h1>
+
+  <div class="menu" id="menu">
+    <!-- Menu items injected by JS -->
+  </div>
+
+  <button id="placeOrderBtn">📲 Place Order</button>
+  <script type="module">
+  import { renderMenu } from "./js/menu.js";
+  import { placeOrder } from "./js/order.js";
+
+  renderMenu();
+
+  document.getElementById("placeOrderBtn")
+    .addEventListener("click", placeOrder);
+</script>
+  
+</body>
+</html>

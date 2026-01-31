@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Butter Masala",
+    "price": 150
+  },
+  {
+    "id": 2,
+    "name": "Butter Naan",
+    "price": 30
+  },
+  {
+    "id": 3,
+    "name": "Veg Biryani",
+    "price": 180
+  }
+]
